@@ -3,4 +3,5 @@
     <File Path=".editorconfig" />
   </Folder>
   <Project Path="ProductCategoryApp/ProductCategoryApp.csproj" />
+  <Project Path="ProductCategoryWebAPI/ProductCategoryWebAPI.csproj" Id="b24939cf-ae41-4f6f-acc0-5f9ca1f83b6c" />
 </Solution>
